@@ -1,0 +1,33 @@
+<h1>paginas</h1>
+
+<h3>Reactive</h3>
+
+<ul class="list-group">
+    @for (item of reactiveMenu; track item.title) {
+    <li [routerLink]="item.route" routerLinkActive="active" class="list-group-item">
+        {{item.title}}
+    </li>
+    }
+</ul>
+
+
+<h3>Auth</h3>
+
+<ul class="list-group">
+    @for (item of authMenu; track item.title) {
+    <li [routerLink]="item.route" routerLinkActive="active" class="list-group-item">
+        {{item.title}}
+    </li>
+    }
+</ul>
+
+
+<h3>Paises</h3>
+
+<ul class="list-group">
+    @for (item of countryMenu; track item.title) {
+    <li [routerLink]="item.route" routerLinkActive="active" class="list-group-item">
+        {{item.title}}
+    </li>
+    }
+</ul>
